@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS Local Assistant",
+  "description": "100% on-device trilingual (English, Hindi, Hinglish) local AI voice assistant with hands-free wake word, modular connectors, and Precision Tactical Arc Reactor HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

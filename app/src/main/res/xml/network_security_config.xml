@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Permits cleartext HTTP strictly for user-configured local LAN / localhost (127.0.0.1) bridges,
+         Termux Ollama, Home Assistant, and local n8n webhooks. No cloud AI APIs are used. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

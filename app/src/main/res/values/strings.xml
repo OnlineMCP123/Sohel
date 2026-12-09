@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">JARVIS Local Assistant</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_hud">JARVIS HUD</string>
+    <string name="tab_connectors">Connectors</string>
+    <string name="tab_ai_voice">AI &amp; Voice</string>
+
+    <!-- Status & Privacy Badges -->
+    <string name="badge_on_device">100% ON-DEVICE</string>
+    <string name="badge_wake_listening">Listening for Jarvis…</string>
+    <string name="badge_wake_paused">Standby Paused</string>
+    <string name="status_idle">STANDBY</string>
+    <string name="status_wake_standby">WAKE STANDBY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">ANALYZING</string>
+    <string name="status_speaking">SPEAKING</string>
+
+    <!-- HUD Controls -->
+    <string name="hud_command_hint">Type in English, Hinglish, or हिंदी…</string>
+    <string name="hud_send_cd">Send command</string>
+    <string name="hud_mic_cd">Start voice command</string>
+    <string name="hud_reactor_cd">Arc Reactor voice trigger</string>
+    <string name="hud_clear_log_cd">Clear conversation history</string>
+    <string name="hud_wake_toggle_cd">Toggle hands-free Jarvis wake word</string>
+    <string name="hud_empty_title">At your service, Sir.</string>
+    <string name="hud_empty_subtitle">Say \"Jarvis\", tap the Arc Reactor, or choose a trilingual command below.</string>
+
+    <!-- Permissions -->
+    <string name="perm_mic_rationale">Microphone access is required for 100% offline voice commands and \"Jarvis\" wake-word detection.</string>
+    <string name="perm_grant_cta">Grant Access</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="fgs_channel_name">JARVIS Wake-Word Standby</string>
+    <string name="fgs_channel_desc">Offline hands-free listener waiting for the \"Jarvis\" wake word.</string>
+    <string name="fgs_notif_title">JARVIS Local Standby</string>
+    <string name="fgs_notif_listening">Listening offline for \"Jarvis\"…</string>
+    <string name="fgs_notif_active">Processing voice command privately…</string>
+    <string name="fgs_action_pause">Pause</string>
+    <string name="fgs_action_open">Open HUD</string>
+
+    <!-- Connectors Hub -->
+    <string name="connectors_title">Connectors Hub</string>
+    <string name="connectors_subtitle">Modular on-device &amp; local LAN capabilities</string>
+    <string name="connectors_add">Add Connector</string>
+    <string name="connectors_custom_section">Custom LAN / Webhook Connectors</string>
+    <string name="connectors_builtin_section">Built-In Connectors</string>
+    <string name="connectors_empty_custom">No custom webhooks yet. Add a local n8n, PC bridge, or Home Assistant webhook without recompiling.</string>
+
+    <!-- Local AI & Voice Settings -->
+    <string name="settings_title">Local AI &amp; Voice</string>
+    <string name="settings_subtitle">Zero cloud APIs. All voice &amp; reasoning stay on this phone.</string>
+    <string name="settings_pick_model">Pick Local Model (.task / .litertlm / .bin)</string>
+    <string name="settings_test_voice">Test Jarvis Voice</string>
+    <string name="settings_test_ha">Test Local Home Assistant</string>
+</resources>
